@@ -11,6 +11,6 @@ Welcome to my Semester 3 Media Design portfolio! Here, you'll find a collection 
 
 # Introduction
 ***
-My name is Coralie, i am 20 years old and originally come from Aruba. In my free time I like to bake and create moodboards for absolutely anything. I've always like the idea of making something look nice, which is why I think i'm so interested in designing. I know what I want to do in the future and I hope to work hard to accomplish it. I love creating and there's so much I want to create. 
+My name is Coralie, I am 20 years old and originally come from Aruba. In my free time I like to bake and create moodboards for absolutely anything. I've always liked the idea of making something look nice, which is why I think i'm so interested in designing. I know what I want to do in the future and I am gonna work hard to accomplish it. I love creating, and there's so much I want to create. 
 
-Because of this I love learning about how to create cool things, so feel free to take a look at some things I made this semester. :)
+Because of this I love learning about how to make cool things, so feel free to take a look at some things I made this semester. :)
