@@ -16,4 +16,4 @@ For the field research, we focused on understanding the client’s audience: den
 ***
 Honestly, this process taught me a lot. Splitting the research this way made it so much easier to handle, and it really showed how much collaboration helps. Library research gave us the base knowledge we needed, but field research was where things got really interesting we focused on the client’s audience (dental offices and small businesses), which helped us come up with practical ideas for rebranding.
 
-My team focused on small businesses, and it was cool seeing the answers come together. I wrote the interview transcripts and learned so much from analyzing the responses. It sucks that the transcripts got deleted, but overall the process taught me how important it is to stay organized and adapt when things don’t go as planned.
+My team focused on small businesses, and it was cool seeing the answers come together. I wrote the interview transcripts and learned so much from analyzing the responses. It sucks that the transcripts got deleted, but overall the process taught me how important it is to stay organized and adapt to your situation.
