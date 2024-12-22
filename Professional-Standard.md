@@ -4,9 +4,9 @@ Both individually and in teams, you apply a relevant methodological approach use
 ## Proof
 * Research for NS-swift
 * Research for YNOT
-* Progress PPT. for YNOT (then Ace studios)
+* [PPT. Progress YNOT? (then Ace Studios)](https://www.canva.com/design/DAGRBduD7rU/Gsam6s4dK_M_ql8YBiEW2A/edit?utm_content=DAGRBduD7rU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Scrum for Go-IT
 * Research for Go-IT
-* User tests for Go-IT
-* PPT. for Go-It client presentation
-* Research for my portfolio on fonts
+* User tests for Go-IT 
+* [PPT. Client Presentation for Go-IT by YNOT?](https://www.canva.com/design/DAGYulb2hhQ/PyntFPHQNiK61v9TlpiwUA/edit?utm_content=DAGYulb2hhQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+* [Research on fonts for my portfolio](https://github.com/coralieerasmus/portfolio-s3/blob/main/pdf/Let's%20learn%20about%20fonts.pdf)
