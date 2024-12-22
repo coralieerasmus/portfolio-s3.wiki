@@ -3,7 +3,6 @@ Both individually and in teams, you apply a relevant methodological approach use
 
 ## Proof
 * Research for NS-swift
-* Research for YNOT
 * [PPT. Progress YNOT? (then Ace Studios)](https://www.canva.com/design/DAGRBduD7rU/Gsam6s4dK_M_ql8YBiEW2A/edit?utm_content=DAGRBduD7rU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Scrum for Go-IT
 * Research for Go-IT
