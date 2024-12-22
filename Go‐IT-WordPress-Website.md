@@ -9,3 +9,7 @@ After designing and user testing the website design it was time to make it a rea
 ![homepage screenshot 2](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/homepage-2.png)
 ![login steps](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/login-steps.png)
 ![login details](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/login-details.png)
+
+# Reflection
+***
+Although it was nice to learn how to work with WordPress, it wasn't so helpful for my group and I in regard to learning outcomes. So next time I would push a little harder or try to change the client's mind.
