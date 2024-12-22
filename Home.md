@@ -4,11 +4,11 @@
 Welcome to my Semester 3 Media Design portfolio! Here, you'll find a collection of projects I've completed, organized according to the various learning outcomes in this semester.
 
 ## Contents:
-1. Conceptualize, Design and Develop Interactive Media Products
-2. Transferable Production
-3. Creative Iterations
-4. Professional Standard
-5. Personal Leadership
+* [LO1 - Conceptualize, design, and develop interactive media products](https://github.com/coralieerasmus/portfolio-s3/wiki/Conceptualize,-Design-and-Develop-Interactive-Media-Products)
+* [LO2 -Transferable Production](https://github.com/coralieerasmus/portfolio-s3/wiki/Transferable-Production)
+* [LO3 -Creative Iterations](https://github.com/coralieerasmus/portfolio-s3/wiki/Creative-Iterations)
+* [LO4 -Professional Standard](https://github.com/coralieerasmus/portfolio-s3/wiki/Professional-Standard)
+* [LO5 -Personal Leadership](https://github.com/coralieerasmus/portfolio-s3/wiki/Personal-Leadership)
 
 # Introduction
 ***
