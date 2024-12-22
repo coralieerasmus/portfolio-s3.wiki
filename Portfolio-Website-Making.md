@@ -10,4 +10,6 @@ For this, I started by researching how to create the interactive gradient. I kne
 I started with some library research. I found a YouTube tutorial by The Coding Train, which explained the basics of shaders and how to set up a 3D scene in three.js. This gave me a solid foundation to start writing my own shader. I also referred to the three.js documentation to understand the technical details, like how to manage time-based animations and control parameters like resolution. Once I felt confident with the basics, I started coding the shader, focusing on creating a gradient effect with smooth, flowing colors inspired by a sunset.
 As I experimented with the code, I noticed the colors weren’t behaving how I wanted. They were blending too much, and the screen became muddy at times, losing the vibrant, distinct colors I wanted to showcase. I kept tweaking the noise function and playing with different parameters, but I couldn’t quite get the result I was aiming for. Which is why I made use of ChatGPT for the things i couldn't figure out. It was also during vacation so I had no teachers I could ask and i didn't wanna wait.
 
-
+# Reflection
+***
+I wish I asked some dev teachers about some of the things I didnt understand, and ended up using ChatGPT for since they could have definitely explained it much clearer to me.
