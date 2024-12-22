@@ -26,4 +26,4 @@ We also tried making the graffitie'd logo ourselves but it failed.
 ![multimedia fail](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/ynot-multimedia.png)
 
 # Reflection
-Im very happy with the style but also meaning behind the style that I found, the graffiti one. I feel as if it perfectly fits our team's brand. 
+Im very happy with the style but also meaning behind the style that I found, the graffiti one. I feel as if it perfectly fits our team's brand. Now I know before designing anything, define to yourself before what you picture, if its with words or a moodboards its a very important step infact its the base of your design process.
