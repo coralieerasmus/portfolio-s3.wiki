@@ -3,8 +3,8 @@ You create engaging concepts and translate them into interactive validated media
 
 ## Proof
 ***
-* NS-Swift lego teleporter
-* Go-IT WordPress Website
-* Go-IT Branding
-* YNOT? logo
-* My portfolio website
+* [NS-Swift Lego Teleporter](https://github.com/coralieerasmus/portfolio-s3/wiki/NS%E2%80%90Swift-Lego-Teleporter)
+* [Go-IT WordPress Website](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-WordPress-Website)
+* [Go-IT Branding](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-Branding)
+* [YNOT? Logo](https://github.com/coralieerasmus/portfolio-s3/wiki/YNOT%3F-Logo)
+* [My Portfolio Website Design](https://github.com/coralieerasmus/portfolio-s3/wiki/YNOT%3F-Logo)
