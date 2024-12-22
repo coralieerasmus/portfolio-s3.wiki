@@ -3,5 +3,5 @@ You are aware of your own strengths and weaknesses, both in the field of ICT and
 
 ## Proof
 ***
-* Attended Dutch Design Week
-* Asked for feedback on my work
+* [Dutch Design Week](https://github.com/coralieerasmus/portfolio-s3/wiki/Dutch-Design-Week)
+* [Feedback](https://github.com/coralieerasmus/portfolio-s3/wiki/Feedback)
