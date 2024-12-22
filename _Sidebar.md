@@ -22,22 +22,24 @@
 * [Portfolio Website Making](https://github.com/coralieerasmus/portfolio-s3/wiki/Portfolio-Website-Making)
 
 ***
-# LO2 - Creative Iterations
-* [Logo's and Web Pages for YNOT?]()
-* [Logo's and Web Pages for Go-IT]()
-* [Web Pages for my portfolio]()
-* [Multimedia elements for Bob Marley website]()
+# LO3 - Creative Iterations
+* [Logo's and Web Pages for YNOT?](https://github.com/coralieerasmus/portfolio-s3/wiki/YNOT%3F-Designs)
+* [Logo's for Go-IT](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-Branding)
+* [Web Pages for Go-IT](https://github.com/coralieerasmus/portfolio-s3/wiki/Web-pages-for-Go%E2%80%90IT)
+* [Web Pages for my portfolio](https://github.com/coralieerasmus/portfolio-s3/wiki/My-Portfolio-Website-Design)
+* [Multimedia elements for Bob Marley website](https://github.com/coralieerasmus/portfolio-s3/wiki/Bob-Marley-Multimedia-Designs-(same-info-as-on-website-cause-its-a-work-in-progress))
 
 ***
-# LO3 - Professional Standard
-* [Research for NS-swift]()
-* [Research for YNOT]()
+# LO4 - Professional Standard
+* [Research for NS-swift](https://github.com/coralieerasmus/portfolio-s3/wiki/NS%E2%80%90Swift-Research)
 * [PPT. Progress YNOT? (then Ace Studios)](https://www.canva.com/design/DAGRBduD7rU/Gsam6s4dK_M_ql8YBiEW2A/edit?utm_content=DAGRBduD7rU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-* [Scrum for Go-IT]()
-* [Research for Go-IT]()
-* [User tests for Go-IT]()
+* [Scrum for Go-IT](https://github.com/coralieerasmus/portfolio-s3/wiki/Scrum-for-Go%E2%80%90It)
+* [Research for Go-IT](https://github.com/coralieerasmus/portfolio-s3/wiki/Research-for-Go%E2%80%90IT)
+* [User tests for Go-IT](https://github.com/coralieerasmus/portfolio-s3/wiki/User-Tests-Go%E2%80%90IT)
 * [PPT. Client Presentation for Go-IT by YNOT?](https://www.canva.com/design/DAGYulb2hhQ/PyntFPHQNiK61v9TlpiwUA/edit?utm_content=DAGYulb2hhQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * [Research on fonts for my portfolio](https://github.com/coralieerasmus/portfolio-s3/blob/main/pdf/Let's%20learn%20about%20fonts.pdf)
 
 ***
-# LO4 - Personal Leadership
+# LO5 - Personal Leadership
+* [Dutch Design Week](https://github.com/coralieerasmus/portfolio-s3/wiki/Dutch-Design-Week)
+* [Feedback](https://github.com/coralieerasmus/portfolio-s3/wiki/Feedback)
