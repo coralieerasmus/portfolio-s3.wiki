@@ -1,3 +1,4 @@
+![header](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/gitwiki-header.png)
 # Portfolio for Semester 3 - Media & Design
 ***
 Welcome to my Semester 3 Media Design portfolio! Here, you'll find a collection of projects I've completed, organized according to the various learning outcomes in this semester.
