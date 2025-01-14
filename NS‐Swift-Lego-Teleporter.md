@@ -5,7 +5,7 @@ We were tasked during the intro week with a project about thinking ahead and thi
 # Production
 ***
 Once I finished doing a bit of research on how current quantum teleporters worked and also using my teammate's idea sketch for the teleporter I began making a minature model of it using legos! The chosen colors were also essential since we branded this as an NS teleporter, so we took a bit of their branding colors to play more into that idea.
-![teleporter sketch](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/teleporter-sketch.png = 250x250))
+![teleporter sketch](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/teleporter-sketch.png = 250x250)
 ![teleporter lego](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/teleporter-lego.png)
 
 # Reflection
