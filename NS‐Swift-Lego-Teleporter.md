@@ -10,4 +10,5 @@ Once I finished doing a bit of [research](https://github.com/coralieerasmus/port
 
 # Reflection
 ***
-There are so many ways of making a model, it doesnt have to be digitally, you also dont have to make it with cardboard and paint. I loved working with a almost out of the box material even though if you think of it it could be more handy than craft supplies.
+There are so many ways of making a model, it doesnt have to be digitally, you also dont have to make it with cardboard and paint. I loved working with a almost out of the box material even though if you think of it it could be more handy than craft supplies. Although I did like using leggos as a means for making the prototype, I think I would still prefer other materials depending on the circumstances.
+
