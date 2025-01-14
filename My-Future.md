@@ -12,6 +12,7 @@ Potential competitors for my future business:
 * https://websitedesignaruba.com/
 * https://www.wowebsites.com/caribbean-website-design/aruba/
 * https://jzmarketing.eu/website-design-aruba/
+
 All great, but a bit dated and boring.
 Aside from this I already have potential customers lined up, again since many family members are entrepeneur's (is this nepotism?)
 
