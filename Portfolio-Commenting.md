@@ -1,1 +1,1 @@
-.
+As this is an important part of LO2, I made sure to comment my code. Josh once told me though to not comment on things that are obvious. I took his advice and commented on main structure and on more complicated things like "index.js". I also generally commented on things that I thought might be helpfull to comment on.
