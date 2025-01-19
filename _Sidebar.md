@@ -11,11 +11,12 @@
 
 ***
 # LO1 - Conceptualize, design, and develop interactive media products
-* [NS-Swift Lego Teleporter](https://github.com/coralieerasmus/portfolio-s3/wiki/NS%E2%80%90Swift-Lego-Teleporter)
-* [Go-IT WordPress Website](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-WordPress-Website)
-* [Go-IT Branding](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-Branding)
-* [YNOT? Logo](https://github.com/coralieerasmus/portfolio-s3/wiki/YNOT%3F-Designs)
-* [My Portfolio Website Design](https://github.com/coralieerasmus/portfolio-s3/wiki/My-Portfolio-Website-Design)
+* [Go-IT Moodboards](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-Moodboards)
+* [Go-IT Interactive Prototype](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-Interactive-Prototype)
+* [Go-IT User-Testing](https://github.com/coralieerasmus/portfolio-s3/wiki/Go%E2%80%90IT-User%E2%80%90Testing)
+* [Passion Project Moodboards](https://github.com/coralieerasmus/portfolio-s3/wiki/Passion-Project-Moodboard)
+* [Fast Forward Brainstorming](https://github.com/coralieerasmus/portfolio-s3/wiki/Fast-Forward-Brainstorming)
+* [Fast Forward Prototype](https://github.com/coralieerasmus/portfolio-s3/wiki/Fast-Forward-Prototype)
 
 ***
 # LO2 - Transferable Production
