@@ -5,6 +5,7 @@ One of the most important part of designing a website, the user test. This has t
 # Process
 ***
 This test was lead by Arthur and documented by Maksim, as for myself I kept track of the participants answers during the tests. I also kept track of the success rate of the tests, making down which tasks the participants passed and which they didn't. Alongside this I kept track of feedback they gave during the test, like feedback on the design and navigation both negative and positive, by writing this on a whiteboard as the tests were ongoing it was much easier to quickly write down what was happening in the moment. Maksim then used the information I had written to write and complete the user-test document.
+
 ![](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/user-test-1.jpg)
 ![](https://github.com/coralieerasmus/portfolio-s3/blob/main/images/gitwiki/user-test-2.jpg)
 
