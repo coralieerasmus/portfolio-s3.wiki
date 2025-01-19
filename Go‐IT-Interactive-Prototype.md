@@ -5,7 +5,8 @@ Once finished with the design for all the web pages it was time to make everythi
 # Process
 ***
 Since we were on a time crunch and had to make the website interactive as soon as possible to user test it, Arthur and I took the liberty of finishing up most of the pages. This was a bit time consuming as the nav bar had to basically be linked to everything. Since the Figma team is private and not owned by me I am not able to link the prototype directly, but here is a screenshot.
-![](https://github.com/coralieerasmus/portfolio-s3/tree/main/images)
+
+![interactive prototype](https://github.com/coralieerasmus/portfolio-s3/tree/main/images)
 
 # Reflection
 ***
