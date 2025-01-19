@@ -1,1 +1,1 @@
-.
+By using VW to size all of my text, images and classes it makes my portfolio automatically responsive. The Index page of my website is completely responsive, however the projects page has a slight problem with the spacing of the top section of the page. Everything else though is full responsive, which makes me quite happy.
