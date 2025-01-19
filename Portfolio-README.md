@@ -1,1 +1,1 @@
-.
+I started with a README file just after finishing my portfolio structure, it includes a brief explanation of what this project is for aswell as what I used to build my website. Aside from this I explain how my structure is laid out, projects are in the website and LO's are in my GitWiki.
